@@ -1,0 +1,26 @@
+run,model,unit,index,mae_x1e-2,source_cell
+R2,LSTM(100)x2 raw,fold,1,0.98,Step 13 (cell 37) saved output 26-11-2026
+R2,LSTM(100)x2 raw,fold,2,0.92,Step 13 (cell 37) saved output 26-11-2026
+R2,LSTM(100)x2 raw,fold,3,1.08,Step 13 (cell 37) saved output 26-11-2026
+R2,LSTM(100)x2 raw,fold,4,0.93,Step 13 (cell 37) saved output 26-11-2026
+R2,LSTM(100)x2 raw,fold,5,1.11,Step 13 (cell 37) saved output 26-11-2026
+R2,CNN-LSTM,fold,1,1.09,Step 13 (cell 37) saved output 26-11-2026
+R2,CNN-LSTM,fold,2,1.23,Step 13 (cell 37) saved output 26-11-2026
+R2,CNN-LSTM,fold,3,2.41,Step 13 (cell 37) saved output 26-11-2026
+R2,CNN-LSTM,fold,4,2.99,Step 13 (cell 37) saved output 26-11-2026
+R2,CNN-LSTM,fold,5,0.98,Step 13 (cell 37) saved output 26-11-2026
+R2,Average of two,fold,1,0.97,Step 13 (cell 37) saved output 26-11-2026
+R2,Average of two,fold,2,1.00,Step 13 (cell 37) saved output 26-11-2026
+R2,Average of two,fold,3,1.56,Step 13 (cell 37) saved output 26-11-2026
+R2,Average of two,fold,4,1.69,Step 13 (cell 37) saved output 26-11-2026
+R2,Average of two,fold,5,1.02,Step 13 (cell 37) saved output 26-11-2026
+R3,LSTM(64) raw,seed,42,2.29,Step 14 (cell 40) saved output 30-11-2026
+R3,LSTM(64) raw,seed,123,2.34,Step 14 (cell 40) saved output 30-11-2026
+R3,LSTM(64) raw,seed,2024,2.14,Step 14 (cell 40) saved output 30-11-2026
+R3,CNN-LSTM,seed,42,1.29,Step 14 (cell 40) saved output 30-11-2026
+R3,CNN-LSTM,seed,123,1.18,Step 14 (cell 40) saved output 30-11-2026
+R3,CNN-LSTM,seed,2024,1.19,Step 14 (cell 40) saved output 30-11-2026
+R4,Average 0.5/0.5,weights,0.5/0.5,1.62,Step 15 (cell 42) saved output 30-11-2026
+R4,Average 0.7/0.3,weights,0.7/0.3,1.59,Step 15 (cell 42) saved output 30-11-2026
+R4,Average 0.3/0.7,weights,0.3/0.7,1.44,Step 15 (cell 42) saved output 30-11-2026
+R5,LSTM(100)x2 raw,single,42,1.43,Step 16 (cell 44) saved output 30-11-2026
